@@ -1,0 +1,35 @@
+{
+  "name": "pz2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "gas": "node scripts/gas.js",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "seed:local": "hardhat run scripts/seed.js --network localhost",
+    "scenario:local": "hardhat run scripts/scenario.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "seed:sepolia": "hardhat run scripts/seed.js --network sepolia",
+    "scenario:sepolia": "hardhat run scripts/scenario.js --network sepolia",
+    "verify": "node scripts/verify.js",
+    "ui": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "DAO: токен голосу, голосування з кворумом, скарбниця (ПЗ2 ТБМН)",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.30.0",
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "ethers": "^6.18.0"
+  },
+  "type": "commonjs"
+}

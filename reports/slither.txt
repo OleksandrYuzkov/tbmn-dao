@@ -1,0 +1,32 @@
+'npx hardhat clean' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\PZ2)
+'npx hardhat clean --global' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\PZ2)
+'npx hardhat compile --force' running (wd: C:\Users\yuzko\Desktop\uni\TBMN\PZ2)
+INFO:Detectors:
+Detector: calls-loop
+Governance.quorum(uint256) (contracts/Governance.sol#225-227) has external calls inside a loop: token.getPastTotalSupply(_proposals[id].snapshot) * quorumBps / 10_000 (contracts/Governance.sol#226)
+	Calls stack containing the loop:
+		Governance.getProposals(uint256,uint256)
+		Governance.getProposal(uint256)
+		Governance.state(uint256)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation/#calls-inside-a-loop
+INFO:Detectors:
+Detector: timestamp
+Governance.castVoteBySig(uint256,Governance.Support,address,uint256,bytes) (contracts/Governance.sol#160-171) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp > deadline (contracts/Governance.sol#165)
+Governance.cancel(uint256) (contracts/Governance.sol#184-192) uses timestamp for comparisons
+	Dangerous comparisons:
+	- msg.sender != _proposals[id].proposer && ! hasRole(GUARDIAN_ROLE,msg.sender) (contracts/Governance.sol#187)
+Governance.state(uint256) (contracts/Governance.sol#213-222) uses timestamp for comparisons
+	Dangerous comparisons:
+	- block.timestamp <= p.deadline (contracts/Governance.sol#218)
+	- forVotes + p.abstainVotes >= quorum(id) && forVotes > p.againstVotes (contracts/Governance.sol#220)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#block-timestamp
+INFO:Detectors:
+Detector: low-level-calls
+Low level call in MultiSig.execute(uint256) (contracts/MultiSig.sol#84-91):
+	- (ok,reason) = t.target.call{value: t.value}(t.data) (contracts/MultiSig.sol#89)
+Low level call in Treasury.withdraw() (contracts/Treasury.sol#62-70):
+	- (ok,None) = msg.sender.call{value: amount}() (contracts/Treasury.sol#68)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls
+INFO:Slither:. analyzed (47 contracts with 102 detectors), 6 result(s) found

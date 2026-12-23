@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f3f5f8; color: #1d2430; }
+header { display: flex; align-items: center; gap: 12px; padding: 12px 24px; background: #1e2a3a; color: #fff; }
+header h1 { font-size: 20px; margin: 0; }
+.spacer { flex: 1; }
+.badge { padding: 3px 10px; border-radius: 12px; background: #42526b; font-size: 13px; }
+.badge.ok { background: #1f7a45; }
+.badge.bad { background: #a8322b; }
+.warn { background: #fdecea; color: #8a1f17; padding: 10px 24px; border-bottom: 1px solid #f3c2bd; }
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 16px 24px; max-width: 1200px; margin: auto; }
+.card { background: #fff; border-radius: 8px; padding: 14px 18px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.card.wide { grid-column: 1 / -1; }
+h2 { font-size: 16px; margin: 0 0 10px; }
+.kv { display: flex; justify-content: space-between; padding: 4px 0; border-bottom: 1px dashed #e3e7ee; }
+.row { display: flex; gap: 8px; margin-top: 8px; align-items: center; }
+.grow { flex: 1; }
+input, select { padding: 6px 8px; border: 1px solid #c5cdd9; border-radius: 6px; font-size: 14px; }
+button { padding: 6px 12px; border: 0; border-radius: 6px; background: #2463c9; color: #fff; cursor: pointer; font-size: 14px; margin-top: 8px; }
+button:disabled { background: #9aa8bd; cursor: default; }
+button.ghost { background: #e7ecf4; color: #1d2430; }
+button.dev { background: #6b5bb5; }
+.mono { font-family: Consolas, monospace; }
+.small { font-size: 12px; color: #52607a; }
+.proposal { border: 1px solid #e3e7ee; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+.proposal .top { display: flex; gap: 10px; align-items: baseline; }
+.state { padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; }
+.s0 { background: #2463c9; } .s1 { background: #a8322b; } .s2 { background: #1f7a45; } .s3 { background: #5b6779; } .s4 { background: #8a8f98; }
+.bar { display: flex; height: 8px; border-radius: 4px; overflow: hidden; background: #e7ecf4; margin: 6px 0; }
+.bar .f { background: #1f9d55; } .bar .a { background: #d64545; } .bar .x { background: #c2c8d2; }
+#toasts { position: fixed; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; width: 380px; }
+.toast { background: #fff; border-left: 5px solid #2463c9; padding: 8px 12px; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.15); font-size: 13px; }
+.toast.ok { border-color: #1f9d55; } .toast.err { border-color: #d64545; }
+a { color: #2463c9; }

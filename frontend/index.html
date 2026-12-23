@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DAO Голосування</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header>
+    <h1>DAO Голосування</h1>
+    <div id="net" class="badge">мережа не підключена</div>
+    <div class="spacer"></div>
+    <select id="devAccount" hidden></select>
+    <button id="connect">Підключити MetaMask</button>
+    <span id="account" class="mono"></span>
+  </header>
+  <div id="netWarn" class="warn" hidden></div>
+  <main>
+    <section class="card" id="me">
+      <h2>Мій акаунт</h2>
+      <div class="kv"><span>Баланс VOTE</span><b id="bal">–</b></div>
+      <div class="kv"><span>Голоси (делеговані)</span><b id="votes">–</b></div>
+      <div class="kv"><span>Делегат</span><span id="delegatee" class="mono">–</span></div>
+      <button id="delegate">Делегувати собі</button>
+      <div class="kv"><span>Мені призначено зі скарбниці</span><b id="owed">–</b></div>
+      <button id="withdraw">Забрати виплату</button>
+    </section>
+    <section class="card">
+      <h2>Скарбниця</h2>
+      <div class="kv"><span>Баланс</span><b id="tBal">–</b></div>
+      <div class="kv"><span>Вільно</span><b id="tFree">–</b></div>
+      <div class="kv"><span>Зарезервовано</span><b id="tOwed">–</b></div>
+      <div class="row"><input id="donate" type="number" step="0.001" min="0" placeholder="ETH"><button id="donateBtn">Внести</button></div>
+      <div class="kv small"><span>Кворум / період / поріг</span><span id="params">–</span></div>
+      <button id="warp" class="dev" hidden>Перемотати час +3 доби (лише локальна мережа)</button>
+    </section>
+    <section class="card wide">
+      <h2>Нова пропозиція</h2>
+      <div class="row">
+        <input id="pRecipient" placeholder="адреса отримувача 0x…" class="mono grow">
+        <input id="pAmount" type="number" step="0.001" min="0" placeholder="ETH">
+      </div>
+      <div class="row"><input id="pText" placeholder="опис: на що підуть кошти" class="grow"><button id="propose">Створити</button></div>
+    </section>
+    <section class="card wide">
+      <h2>Пропозиції</h2>
+      <div id="proposals"></div>
+      <div class="row"><button id="prev">Новіші</button><span id="page" class="small"></span><button id="next">Старіші</button></div>
+    </section>
+    <section class="card wide">
+      <h2>Історія подій (з ланцюга)</h2>
+      <div id="history" class="mono small"></div>
+    </section>
+  </main>
+  <aside id="toasts"></aside>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

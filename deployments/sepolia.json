@@ -1,0 +1,23 @@
+{
+  "network": "sepolia",
+  "chainId": 11155111,
+  "deployer": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034",
+  "params": {
+    "votingPeriod": 300,
+    "quorumBps": 2000,
+    "threshold": "100000000000000000000",
+    "multisigOwners": [
+      "0xd64d8a0aB9F8f554605000ee3710543d8B74b034"
+    ],
+    "multisigThreshold": 1,
+    "guardian": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034"
+  },
+  "contracts": {
+    "MultiSig": "0xBaDb9c949B002B5A5ee6c13d1560D34e64Fef128",
+    "GovToken": "0xC29626e7FF66A3017482c0941F09B4ac86b42b4d",
+    "Treasury": "0x1087CC44173d9B551Be20bc9684CF90739Eb9362",
+    "Governance": "0x269F431c200c89c228190DC40e58E7d873a4a770"
+  },
+  "startBlock": 12392455,
+  "deployedAt": "2026-12-22T22:36:31.779Z"
+}

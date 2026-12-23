@@ -1,0 +1,50 @@
+{
+  "31337": {
+    "network": "localhost",
+    "chainId": 31337,
+    "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "params": {
+      "votingPeriod": 300,
+      "quorumBps": 2000,
+      "threshold": "100000000000000000000",
+      "multisigOwners": [
+        "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+        "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC"
+      ],
+      "multisigThreshold": 2,
+      "guardian": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    },
+    "contracts": {
+      "MultiSig": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+      "GovToken": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+      "Treasury": "0x9fE46736679d2D9a65F0992F2272dE9f3c7fa6e0",
+      "Governance": "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9"
+    },
+    "startBlock": 0,
+    "deployedAt": "2026-12-23T04:22:18.651Z"
+  },
+  "11155111": {
+    "network": "sepolia",
+    "chainId": 11155111,
+    "deployer": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034",
+    "params": {
+      "votingPeriod": 300,
+      "quorumBps": 2000,
+      "threshold": "100000000000000000000",
+      "multisigOwners": [
+        "0xd64d8a0aB9F8f554605000ee3710543d8B74b034"
+      ],
+      "multisigThreshold": 1,
+      "guardian": "0xd64d8a0aB9F8f554605000ee3710543d8B74b034"
+    },
+    "contracts": {
+      "MultiSig": "0xBaDb9c949B002B5A5ee6c13d1560D34e64Fef128",
+      "GovToken": "0xC29626e7FF66A3017482c0941F09B4ac86b42b4d",
+      "Treasury": "0x1087CC44173d9B551Be20bc9684CF90739Eb9362",
+      "Governance": "0x269F431c200c89c228190DC40e58E7d873a4a770"
+    },
+    "startBlock": 12392455,
+    "deployedAt": "2026-12-22T22:36:31.779Z"
+  }
+}

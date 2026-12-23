@@ -1,0 +1,5 @@
+верифікація MultiSig 0xBaDb9c949B002B5A5ee6c13d1560D34e64Fef128
+Successfully submitted source code for contract
+contracts/MultiSig.sol:MultiSig at 0xBaDb9c949B002B5A5ee6c13d1560D34e64Fef128
+for verification on the block explorer. Waiting for verification result...
+
